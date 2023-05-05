@@ -1,7 +1,8 @@
 #* proyecto de tecnología *
 
 Fe Y Alegría Aures 
-aplicación de conceptos de materiales 
+aplicación de conceptos de materiales
+ 
 **por**
 
 * Yoryelys Alexandra Cortez Ostos : jefa de plataforma , coordinadora
